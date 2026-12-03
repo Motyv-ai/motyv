@@ -2,9 +2,8 @@
   "$schema": "https://antigravity.google/schemas/v1/plugin.json",
   "name": "motyv",
   "displayName": "Motyv",
-  "version": "1.2.6",
+  "version": "1.2.7",
   "description": "Судова практика України (позиції ВС і апеляції, суди й судді), законодавство і перевірка контрагентів — Motyv",
-  "logo": "assets/logo.png",
   "suggestedPrompts": [
     "Знайди практику ВС щодо 3 % річних за ст. 625 ЦК",
     "Прочитай ст. 43 ЦПК і дай практику до неї",
