@@ -1,47 +1,23 @@
-# Motyv — плагін для Claude Code, Gemini CLI, Antigravity CLI і ChatGPT/Codex
+# Motyv — плагін для Claude
 
-Плагін підключає [Motyv](https://motyv.ai) до Claude Code: судова практика України
+Плагін підключає [Motyv](https://motyv.ai) до Claude: судова практика України
 (правові позиції Верховного Суду й апеляції з цитатами, рішення всіх судів із реєстру,
 судді й суди), законодавство (акти Ради, редакції, практика за статтею), листи органів,
 практика ЄСПЛ проти України і перевірка контрагентів (ЄДР, суди, боржники, санкції).
 
-## Встановлення
+## Підключення
 
-```bash
-claude plugin marketplace add Motyv-ai/motyv
-claude plugin install motyv@motyv
-```
-
-або в самому Claude Code: `/plugin` → **Add marketplace** → `Motyv-ai/motyv`.
-
-Під час першого звернення до Motyv відкриється браузер для входу у ваш акаунт Motyv
-(OAuth). Паролів і ключів плагін не зберігає. Потрібен акаунт на [motyv.ai](https://motyv.ai) —
-пробний період безкоштовний.
-
-## Gemini CLI
-
-```bash
-gemini extensions install https://github.com/Motyv-ai/motyv
-```
-
-Розширення (`gemini-extension.json`) підключає той самий MCP-сервер і скіл `skills/motyv`.
-Вхід у Motyv — так само через браузер (OAuth) під час першого звернення.
-
-## Antigravity CLI
-
-```bash
-agy plugin install https://github.com/Motyv-ai/motyv
-```
-
-Плагін (`.antigravity-plugin/plugin.json` + `mcp.json`) підключає той самий MCP-сервер і скіл.
-Вхід у Motyv — через браузер (OAuth) під час першого звернення.
+Плагін ставиться з каталогу плагінів Claude. Під час першого звернення до Motyv
+відкриється браузер для входу у ваш акаунт Motyv (OAuth); паролів плагін не зберігає.
+Потрібен акаунт Motyv — пробний період безкоштовний. Як підключити Motyv до інших
+застосунків (claude.ai, ChatGPT, Gemini, Codex, Cursor та інших) — на [motyv.ai](https://motyv.ai).
 
 ## Що всередині
 
-- `.mcp.json` — MCP-сервер `https://mcp.motyv.ai/mcp`: пошук позицій ВС, дослівний пошук
-  у текстах, реєстр рішень, судді, закони, контрагенти, «Обране».
-- `skills/motyv/SKILL.md` — скіл: як шукати і як відповідати юристу (посилання на справу й
-  дату, чесне «у базі не знайдено» замість «практики немає»).
+- MCP-сервер Motyv: пошук позицій ВС, дослівний пошук у текстах, реєстр рішень, судді,
+  закони, контрагенти, «Обране».
+- Скіл `motyv`: як шукати і як відповідати юристу (посилання на справу й дату, чесне
+  «у базі не знайдено» замість «практики немає»).
 
 ## Приклади питань
 
@@ -50,9 +26,4 @@ agy plugin install https://github.com/Motyv-ai/motyv
 - «Перевір ТОВ з кодом 12345678: суди, боржники, санкції»
 - «Прочитай ст. 10 Закону № 2493 і дай практику до неї»
 
-## Інші клієнти
-
-Той самий MCP-сервер працює в claude.ai (Settings → Connectors → Add custom connector →
-`https://mcp.motyv.ai/mcp`), ChatGPT і Codex.
-
-Питання й відгуки — support@motyv.ai або [@motyv_supportbot](https://t.me/motyv_supportbot).
+Питання й відгуки — [бот підтримки в Telegram](https://t.me/motyv_supportbot).
