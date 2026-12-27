@@ -1,7 +1,8 @@
 {
   "name": "motyv",
-  "version": "1.2.12",
-  "description": "Судова практика України (позиції ВС і апеляції, суди й судді), законодавство і перевірка контрагентів — Motyv у Claude Code",
+  "displayName": "Motyv: Ukrainian Law & Court Practice",
+  "version": "1.2.13",
+  "description": "Ukrainian case law, Supreme Court positions, court decisions, legislation, judges and company checks. Судова практика, закони, рішення судів, судді, контрагенти.",
   "icon": "./.claude-plugin/icon.png",
   "author": {
     "name": "Motyv",
@@ -12,11 +13,23 @@
   "license": "MIT",
   "keywords": [
     "ukraine",
+    "ukrainian law",
     "law",
     "legal",
-    "court",
-    "supreme-court",
-    "mcp"
+    "case law",
+    "court decisions",
+    "supreme court",
+    "legislation",
+    "judges",
+    "company check",
+    "mcp",
+    "судова практика",
+    "судові рішення",
+    "закони",
+    "законодавство",
+    "кодекси",
+    "судді",
+    "контрагенти"
   ],
   "privacyPolicyUrl": "https://motyv.ai/konfidentsiinist/"
 }

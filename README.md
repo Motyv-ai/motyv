@@ -5,6 +5,14 @@
 судді й суди), законодавство (акти Ради, редакції, практика за статтею), листи органів,
 практика ЄСПЛ проти України і перевірка контрагентів (ЄДР, суди, боржники, санкції).
 
+Шукайте закони, кодекси й постанови, судові рішення та судову практику звичайними словами:
+відповідь адвокату чи юристу спирається на справу з номером, датою й дослівною цитатою.
+
+**In English.** Motyv is legal research for Ukraine (UA): case law of the Supreme Court and appellate
+courts with verbatim quotes, court decisions of all Ukrainian courts from the state register, judges and
+court statistics, laws and codes with their editions, ECHR judgments against Ukraine, and company checks
+(state register, court cases, debtors, sanctions). Ask in Ukrainian or English; the sources are in Ukrainian.
+
 ## Підключення
 
 Плагін ставиться з каталогу плагінів Claude. Під час першого звернення до Motyv
