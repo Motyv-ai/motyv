@@ -27,6 +27,18 @@ court statistics, laws and codes with their editions, ECHR judgments against Ukr
 - Скіл `motyv`: як шукати і як відповідати юристу (посилання на справу й дату, чесне
   «у базі не знайдено» замість «практики немає»).
 
+## Що інструменти можуть змінити
+
+Більшість інструментів лише шукає й читає. Змінювати дані вони можуть тільки у вашому акаунті Motyv:
+
+- «Обране»: додати, перекласти або видалити збережені документи й нотатки; створити, перейменувати або видалити папку;
+- стеження: поставити або видалити стеження за справою, суддею, компанією, статтею закону чи пошуком; поки воно діє, Motyv надсилає сповіщення вам на сайті, у Telegram чи на пошту;
+- судді: замовити догрузку додаткових рішень судді.
+
+Іншим людям інструменти не пишуть, нічого не публікують, не оплачують і доступів не змінюють.
+
+**What the tools can change.** Most tools only search and read. In your own Motyv account they can add, move or delete saved documents, notes and folders; add or delete watches (while a watch is on, Motyv sends notifications to you on the site, by Telegram or email); and order more of a judge's decisions to be loaded. They do not message other people, publish, pay or change access.
+
 ## Приклади питань
 
 - «Яка практика ВС щодо стягнення 3 % річних за ст. 625 ЦК при простроченні держави?»
